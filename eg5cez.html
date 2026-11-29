@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>施術報告書｜福田様｜2026年11月29日</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root { color-scheme: only light; }
+  html, body { background: #ffffff !important; color: #222222 !important; }
+  @media (prefers-color-scheme: dark) {
+    html, body { background: #ffffff !important; color: #222222 !important; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'BIZ UDPGothic', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Noto Sans CJK JP', sans-serif;
+    font-size: 17px;
+    line-height: 1.75;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 480px; margin: 0 auto; padding: 0 18px 32px; background: #ffffff; }
+
+  /* 表紙 */
+  .cover { text-align: center; padding: 48px 0 30px; border-bottom: 2px solid #a8822a; }
+  .eyebrow { font-size: 13px; letter-spacing: .3em; color: #1f4d3a; font-weight: 700; }
+  .cover h1 { font-size: 32px; color: #1f4d3a; margin: 14px 0 6px; letter-spacing: .08em; }
+  .cover .name { font-size: 26px; font-weight: 700; margin: 18px 0 2px; }
+  .cover .date { font-size: 16px; color: #444; }
+  .cover .catch {
+    margin: 26px auto 0; font-size: 21px; font-weight: 700; color: #1f4d3a; line-height: 1.6;
+    border-top: 1px solid #a8822a; border-bottom: 1px solid #a8822a; padding: 14px 4px; display: inline-block;
+  }
+
+  .disclaimer { font-size: 14px; color: #444; margin: 20px 0 0; line-height: 1.7; }
+
+  /* 目次 */
+  .toc { margin: 26px 0 8px; background: #f4f7f5; border-radius: 16px; padding: 18px 20px; }
+  .toc .lead { font-size: 20px; font-weight: 700; color: #1f4d3a; margin-bottom: 8px; }
+  .toc ol { margin: 0; padding: 0; list-style: none; }
+  .toc li { display: flex; font-size: 17px; padding: 6px 0; border-top: 1px solid #dfe7e2; }
+  .toc li:first-child { border-top: none; }
+  .toc .no { flex: 0 0 auto; color: #1f4d3a; font-weight: 700; margin-right: 10px; }
+
+  /* 各部 */
+  section { margin-top: 44px; }
+  .part { font-size: 15px; font-weight: 700; color: #1f4d3a; letter-spacing: .15em; }
+  h2 { font-size: 23px; color: #1f4d3a; margin: 4px 0 16px; line-height: 1.45; padding-bottom: 8px; border-bottom: 3px solid #a8822a; }
+
+  /* 第1部 */
+  .radar { width: 100%; height: auto; display: block; }
+  .legend { text-align: center; font-size: 14px; color: #333; margin: 6px 0 18px; line-height: 1.9; }
+  .legend .ring { display: inline-block; width: 14px; height: 14px; border: 3px solid #1f4d3a; border-radius: 50%; vertical-align: -2px; margin-right: 4px; }
+  .legend .line { display: inline-block; width: 20px; height: 4px; background: #c2661f; vertical-align: 4px; margin: 0 4px 0 14px; }
+  .rank { list-style: none; margin: 0; padding: 0; }
+  .rank li { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid #eeeeee; font-size: 18px; font-weight: 700; }
+  .rank .b { flex: 0 0 auto; background: #c2661f; color: #fff; border-radius: 999px; font-size: 15px; padding: 2px 10px; }
+  .fine { margin: 14px 0 0; font-size: 17px; color: #1f4d3a; font-weight: 700; }
+  .fine::before { content: "✓ "; }
+  .note { font-size: 14px; color: #555; margin-top: 10px; }
+
+  /* 第2部 */
+  .flow { width: 100%; height: auto; display: block; margin: 4px 0 10px; }
+  .calm { background: #1f4d3a; color: #ffffff; border-radius: 18px; padding: 22px 20px; text-align: center; font-size: 20px; font-weight: 700; line-height: 1.7; margin-top: 10px; }
+
+  /* 第3部 */
+  .step { display: flex; align-items: center; gap: 12px; border: 2px solid #e6dfcc; border-radius: 18px; padding: 14px 16px; }
+  .step .num { flex: 0 0 auto; font-size: 30px; font-weight: 700; color: #a8822a; width: 26px; text-align: center; }
+  .step svg { flex: 0 0 64px; width: 64px; height: 64px; }
+  .step .t { font-size: 19px; font-weight: 700; line-height: 1.5; }
+  .down { text-align: center; color: #a8822a; font-size: 20px; line-height: 1; margin: 6px 0; }
+
+  /* 最後の絵 */
+  .finale { margin-top: 52px; padding: 26px 0 8px; border-top: 2px solid #a8822a; }
+  .finale svg { width: 100%; height: auto; display: block; }
+
+  /* フッター */
+  footer { margin-top: 40px; padding: 26px 0 8px; border-top: 1px solid #dddddd; text-align: center; }
+  .theory { font-size: 15px; letter-spacing: .25em; color: #1f4d3a; font-weight: 700; }
+  .nm { font-size: 22px; font-weight: 700; margin: 14px 0 6px; }
+  .prof { font-size: 14px; color: #333; text-align: left; line-height: 1.8; margin: 8px 0 14px; }
+  .loc { font-size: 15px; color: #333; margin-bottom: 16px; }
+  .btn { display: block; text-decoration: none; font-size: 17px; font-weight: 700; border-radius: 14px; padding: 14px 10px; margin: 10px 0; }
+  .btn.line { background: #06C755; color: #ffffff; }
+  .btn.map { background: #ffffff; color: #1f4d3a; border: 2px solid #1f4d3a; }
+  .foot { font-size: 13px; color: #555; margin-top: 16px; line-height: 1.7; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 表紙 -->
+  <div class="cover">
+    <div class="eyebrow">SANJO KENKO-DO</div>
+    <h1>施術報告書</h1>
+    <div class="name">福田様</div>
+    <div class="date">2026年11月29日（日）</div>
+    <div class="catch">寒い朝に、<br>よくがんばった体です。</div>
+  </div>
+
+  <p class="disclaimer">※本日の施術で触れた場所だけを記録したものです。症状の背景には、さまざまな要素が複雑に関わっています。</p>
+
+  <!-- 目次 -->
+  <div class="toc">
+    <div class="lead">今日の報告は、3つの話です</div>
+    <ol>
+      <li><span class="no">第1部</span><span>来たとき、<br>標準からはなれていた順</span></li>
+      <li><span class="no">第2部</span>寒い日の、体と心</li>
+      <li><span class="no">第3部</span>今夜の、3つのこと</li>
+    </ol>
+  </div>
+
+  <!-- 第1部 -->
+  <section>
+    <div class="part">第1部</div>
+    <h2>来たとき、<br>標準からはなれていた順</h2>
+
+    <svg class="radar" viewBox="0 0 420 410" role="img" aria-label="来たときの体の丸いグラフ">
+      <!-- 軸 -->
+      <g stroke="#dddddd" stroke-width="2">
+        <line x1="210" y1="210" x2="210" y2="62"/>
+        <line x1="210" y1="210" x2="338" y2="136"/>
+        <line x1="210" y1="210" x2="338" y2="284"/>
+        <line x1="210" y1="210" x2="210" y2="358"/>
+        <line x1="210" y1="210" x2="82" y2="284"/>
+        <line x1="210" y1="210" x2="82" y2="136"/>
+      </g>
+      <!-- 標準の輪 -->
+      <circle cx="210" cy="210" r="90" fill="#eef5f0" stroke="#1f4d3a" stroke-width="5"/>
+      <!-- 今日の線 -->
+      <polygon points="210,75 237.3,194.3 252.9,234.8 210,264 128.2,257.3 132.1,165"
+               fill="#c2661f" fill-opacity="0.12" stroke="#c2661f" stroke-width="4" stroke-linejoin="round"/>
+      <!-- 順位 -->
+      <g font-family="'BIZ UDPGothic','Noto Sans CJK JP',sans-serif" font-weight="700" font-size="17" fill="#ffffff" text-anchor="middle">
+        <circle cx="210" cy="75" r="15" fill="#c2661f"/><text x="210" y="81">1</text>
+        <circle cx="237.3" cy="194.3" r="15" fill="#c2661f"/><text x="237.3" y="200.3">2</text>
+        <circle cx="252.9" cy="234.8" r="15" fill="#c2661f"/><text x="252.9" y="240.8">3</text>
+        <circle cx="210" cy="264" r="15" fill="#c2661f"/><text x="210" y="270">4</text>
+      </g>
+      <!-- 項目名 -->
+      <g font-family="'BIZ UDPGothic','Noto Sans CJK JP',sans-serif" font-weight="700" font-size="18" fill="#222222" text-anchor="middle">
+        <text x="210" y="40">体の横のすじ</text>
+        <text x="352" y="124">体の守り</text>
+        <text x="352" y="306">体の電池</text>
+        <text x="210" y="392">心の元気</text>
+        <text x="68" y="306">燃やす力</text>
+        <text x="68" y="124">体のバランス</text>
+      </g>
+    </svg>
+
+    <div class="legend">
+      <span class="ring"></span>標準<span class="line"></span>今日<br>
+      輪の内がわ＝少なめ　輪の外がわ＝多め
+    </div>
+
+    <ol class="rank">
+      <li><span class="b">1位</span><span>体の横のすじが、<br>がんばりすぎていた（とくに左）</span></li>
+      <li><span class="b">2位</span>体の守りが、下がっていた</li>
+      <li><span class="b">3位</span>体の電池が、減っていた</li>
+      <li><span class="b">4位</span>心の元気が、少なめだった</li>
+    </ol>
+    <p class="fine">燃やす力と体のバランスは、元気でした</p>
+    <p class="note">※測定は、病気の判定ではありません</p>
+  </section>
+
+  <!-- 第2部 -->
+  <section>
+    <div class="part">第2部</div>
+    <h2>寒い日の、体と心</h2>
+
+    <svg class="flow" viewBox="0 0 360 190" role="img" aria-label="寒い朝、全力で投げた、体も心もカチカチ気味">
+      <!-- 雪 -->
+      <g stroke="#4f6f95" stroke-width="4" stroke-linecap="round" fill="none">
+        <line x1="55" y1="38" x2="55" y2="102"/>
+        <line x1="27.3" y1="54" x2="82.7" y2="86"/>
+        <line x1="27.3" y1="86" x2="82.7" y2="54"/>
+        <polyline points="47,44 55,52 63,44"/>
+        <polyline points="47,96 55,88 63,96"/>
+        <polyline points="31,64 41,62 38,52"/>
+        <polyline points="79,76 69,78 72,88"/>
+        <polyline points="31,76 41,78 38,88"/>
+        <polyline points="79,64 69,62 72,52"/>
+      </g>
+      <!-- 矢印1 -->
+      <line x1="100" y1="70" x2="128" y2="70" stroke="#a8822a" stroke-width="4" stroke-linecap="round"/>
+      <polygon points="126,62 138,70 126,78" fill="#a8822a"/>
+      <!-- ボール -->
+      <circle cx="180" cy="70" r="32" fill="#ffffff" stroke="#555555" stroke-width="3"/>
+      <path d="M161,46 Q173,70 161,94" stroke="#c2661f" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M199,46 Q187,70 199,94" stroke="#c2661f" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <!-- 矢印2 -->
+      <line x1="224" y1="70" x2="252" y2="70" stroke="#a8822a" stroke-width="4" stroke-linecap="round"/>
+      <polygon points="250,62 262,70 250,78" fill="#a8822a"/>
+      <!-- カチカチの人 -->
+      <g stroke="#1f4d3a" stroke-width="4" stroke-linecap="round" fill="none">
+        <circle cx="305" cy="36" r="12"/>
+        <line x1="305" y1="48" x2="305" y2="92"/>
+        <line x1="305" y1="58" x2="289" y2="90"/>
+        <line x1="305" y1="58" x2="321" y2="90"/>
+        <line x1="305" y1="92" x2="294" y2="120"/>
+        <line x1="305" y1="92" x2="316" y2="120"/>
+      </g>
+      <g stroke="#c2661f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <polyline points="270,52 276,44 282,52 288,44"/>
+        <polyline points="322,44 328,52 334,44 340,52"/>
+      </g>
+      <!-- ことば -->
+      <g font-family="'BIZ UDPGothic','Noto Sans CJK JP',sans-serif" font-weight="700" font-size="17" fill="#222222" text-anchor="middle">
+        <text x="55" y="152">寒い朝</text>
+        <text x="180" y="152">全力で</text>
+        <text x="180" y="176">投げた</text>
+        <text x="305" y="152">体も心も</text>
+        <text x="305" y="176">カチカチ気味</text>
+      </g>
+    </svg>
+
+    <div class="calm">寒い時期は、だれでも<br>こうなりやすいです。<br>体がゆるむと、<br>心もいっしょにゆるみます。</div>
+  </section>
+
+  <!-- 第3部 -->
+  <section>
+    <div class="part">第3部</div>
+    <h2>今夜の、3つのこと</h2>
+
+    <div class="step">
+      <div class="num">1</div>
+      <svg viewBox="0 0 80 80" aria-hidden="true">
+        <g stroke="#c2661f" stroke-width="3" stroke-linecap="round" fill="none">
+          <path d="M28,34 q-5,-6 0,-12 q5,-6 0,-12"/>
+          <path d="M40,34 q-5,-6 0,-12 q5,-6 0,-12"/>
+          <path d="M52,34 q-5,-6 0,-12 q5,-6 0,-12"/>
+        </g>
+        <path d="M10,40 H70 A30,26 0 0 1 10,40 Z" fill="#1f4d3a"/>
+        <rect x="28" y="66" width="24" height="5" rx="2" fill="#1f4d3a"/>
+      </svg>
+      <div class="t">温かいものを食べる</div>
+    </div>
+    <div class="down">▼</div>
+
+    <div class="step">
+      <div class="num">2</div>
+      <svg viewBox="0 0 80 80" aria-hidden="true">
+        <g stroke="#c2661f" stroke-width="3" stroke-linecap="round" fill="none">
+          <path d="M30,30 q-5,-6 0,-12 q5,-6 0,-12"/>
+          <path d="M46,30 q-5,-6 0,-12 q5,-6 0,-12"/>
+        </g>
+        <path d="M6,38 H74 V48 A14,14 0 0 1 60,62 H20 A14,14 0 0 1 6,48 Z" fill="#4f6f95"/>
+        <line x1="20" y1="62" x2="16" y2="72" stroke="#4f6f95" stroke-width="4" stroke-linecap="round"/>
+        <line x1="60" y1="62" x2="64" y2="72" stroke="#4f6f95" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+      <div class="t">お風呂で、<br>ゆっくり温まる</div>
+    </div>
+    <div class="down">▼</div>
+
+    <div class="step">
+      <div class="num">3</div>
+      <svg viewBox="0 0 80 80" aria-hidden="true">
+        <circle cx="36" cy="42" r="24" fill="#a8822a"/>
+        <circle cx="48" cy="34" r="20" fill="#ffffff"/>
+        <circle cx="64" cy="58" r="3" fill="#a8822a"/>
+        <circle cx="68" cy="20" r="3" fill="#a8822a"/>
+        <circle cx="56" cy="70" r="2" fill="#a8822a"/>
+      </svg>
+      <div class="t">いつもより、<br>早めに寝る</div>
+    </div>
+  </section>
+
+  <!-- 変化の絵 -->
+  <div class="finale">
+    <svg viewBox="0 0 360 200" role="img" aria-label="施術前は途切れた輪、施術後はつながった輪">
+      <circle cx="85" cy="88" r="50" fill="none" stroke="#4f6f95" stroke-width="10" stroke-dasharray="52 26" stroke-linecap="round" transform="rotate(-90 85 88)"/>
+      <line x1="152" y1="88" x2="198" y2="88" stroke="#a8822a" stroke-width="6" stroke-linecap="round"/>
+      <polygon points="194,76 212,88 194,100" fill="#a8822a"/>
+      <circle cx="275" cy="88" r="50" fill="#eef5f0" stroke="#1f4d3a" stroke-width="12"/>
+      <g font-family="'BIZ UDPGothic','Noto Sans CJK JP',sans-serif" font-weight="700" font-size="21" text-anchor="middle">
+        <text x="85" y="180" fill="#4f6f95">施術前</text>
+        <text x="275" y="180" fill="#1f4d3a">施術後</text>
+      </g>
+    </svg>
+  </div>
+
+  <!-- フッター -->
+  <footer>
+    <div class="theory">神 経 反 射 入 力 装 置 論</div>
+    <div class="nm">谷 弘誠</div>
+    <p class="prof">柔道整復師。三条健康堂接骨院 院長。香川県高松市にて30年間、延べ1万人以上の施術を行う。年間約200冊の読書を続け、noteメンバーシップ「50代からの教養ノート」を主宰。</p>
+    <div class="loc">香川県高松市由良町・由良川東公園のそば</div>
+    <a class="btn line" href="https://lin.ee/dwRtwDv">💬 LINEでご相談</a>
+    <a class="btn map" href="https://maps.app.goo.gl/KSWnwyvzUj99aT2Y6">📍 Googleマップで見る</a>
+    <div class="foot">本報告書は、測定と施術の所見をもとにした記録です。<br>診断や治療方針は、医療機関の判断によります。</div>
+  </footer>
+
+</div>
+</body>
+</html>
