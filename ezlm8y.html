@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
+<title>施術報告書｜富野様｜三条健康堂接骨院</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light only;--green:#1f4d3a;--gold:#a8822a;--blue:#4f6f95;--orange:#c2661f;--ok:#2f8f5b;--ink:#22302a;--line:#d9ded9;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{background:#ffffff !important;color:#22302a !important;}
+body{font-family:"BIZ UDPGothic","BIZ UDPゴシック","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo","Noto Sans CJK JP","Noto Sans JP",sans-serif;font-size:18px;line-height:1.7;-webkit-text-size-adjust:100%;}
+.wrap{max-width:480px;margin:0 auto;padding:0 18px 44px;background:#ffffff;}
+svg{display:block;width:100%;height:auto;}
+svg text{font-family:inherit;}
+
+/* 表紙 */
+.cover{text-align:center;padding:46px 0 34px;border-bottom:3px solid var(--green);}
+.eyebrow{font-size:14px;letter-spacing:.28em;color:var(--gold);font-weight:700;}
+.cover h1{font-size:36px;color:var(--green);letter-spacing:.12em;margin-top:12px;line-height:1.3;}
+.rule{width:64px;height:2px;background:var(--gold);margin:20px auto;}
+.name{font-size:28px;font-weight:700;color:var(--ink);}
+.name small{font-size:20px;font-weight:400;margin-left:6px;}
+.date{font-size:17px;color:#44524b;margin-top:6px;}
+.catch{margin:26px auto 0;padding:16px 14px;border:2px solid var(--gold);border-radius:10px;font-size:21px;font-weight:700;color:var(--green);line-height:1.6;}
+
+.disc{margin:24px 0 0;padding:12px 14px;border-left:4px solid var(--gold);font-size:15px;color:#44524b;line-height:1.7;}
+
+/* 目次 */
+.toc{margin:30px 0 0;padding:20px 18px 14px;border:2px solid var(--green);border-radius:12px;}
+.toc h2{font-size:21px;color:var(--green);margin-bottom:12px;}
+.toc li{list-style:none;display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:18px;}
+.toc li b{flex:none;width:32px;height:32px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-size:17px;}
+
+/* 部 */
+.part{margin-top:52px;}
+.pill{display:inline-block;background:var(--green);color:#fff;font-size:15px;font-weight:700;letter-spacing:.14em;padding:3px 14px;border-radius:20px;}
+.part h2{font-size:24px;color:var(--green);line-height:1.45;margin:10px 0 18px;padding-bottom:10px;border-bottom:2px solid var(--gold);}
+.part h2 small{display:block;font-size:17px;color:#44524b;font-weight:400;}
+
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;font-size:15px;color:#44524b;margin:6px 0 4px;}
+.legend span{display:inline-flex;align-items:center;gap:6px;}
+.lg-ring{width:18px;height:18px;border-radius:50%;border:4px solid var(--ok);}
+.lg-line{width:22px;height:4px;background:var(--orange);border-radius:2px;}
+.inout{text-align:center;font-size:15px;color:#44524b;}
+
+.rank{margin-top:18px;}
+.rank li{list-style:none;display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid var(--line);font-size:18px;line-height:1.5;}
+.rank li b{flex:none;width:52px;text-align:center;background:var(--orange);color:#fff;border-radius:8px;font-size:16px;padding:3px 0;}
+.okline{display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:18px;}
+.okline b{flex:none;width:52px;text-align:center;background:var(--ok);color:#fff;border-radius:8px;font-size:16px;padding:3px 0;}
+.tiny{font-size:15px;color:#44524b;margin-top:12px;}
+
+/* 前後の絵 */
+.item{margin-top:26px;padding:16px 12px 18px;border:1px solid var(--line);border-radius:12px;}
+.item h3{display:flex;align-items:center;gap:10px;font-size:20px;color:var(--ink);margin-bottom:12px;line-height:1.4;}
+.item h3 b{flex:none;min-width:52px;text-align:center;background:var(--orange);color:#fff;border-radius:8px;font-size:16px;padding:3px 8px;}
+.item h3 b.num{min-width:34px;width:34px;height:34px;border-radius:50%;padding:0;display:flex;align-items:center;justify-content:center;font-size:18px;}
+.pair{display:grid;grid-template-columns:1fr 30px 1fr;align-items:center;}
+.pair .arrow{font-size:26px;color:var(--gold);text-align:center;font-weight:700;}
+.fig{text-align:center;}
+.tag{display:inline-block;margin-top:6px;font-size:15px;font-weight:700;padding:2px 14px;border-radius:20px;color:#fff;}
+.tag.b{background:var(--blue);}
+.tag.a{background:var(--ok);}
+.one{text-align:center;font-size:19px;font-weight:700;color:var(--green);margin-top:12px;line-height:1.5;}
+
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+.maps .cap{text-align:center;font-size:15px;color:#44524b;margin-top:2px;}
+
+.safe{margin-top:30px;background:var(--green);color:#fff;border-radius:14px;padding:26px 16px;text-align:center;}
+.safe .l1{font-size:26px;font-weight:700;letter-spacing:.04em;}
+.safe .l2{font-size:21px;font-weight:700;margin-top:8px;line-height:1.6;}
+
+.final{margin-top:56px;padding:26px 8px 22px;border-top:3px solid var(--green);border-bottom:3px solid var(--green);}
+.final .pair{grid-template-columns:1fr 34px 1fr;}
+.final .tag{font-size:17px;padding:3px 18px;margin-top:10px;}
+
+footer{margin-top:40px;text-align:center;}
+.theory{font-size:16px;letter-spacing:.3em;color:var(--gold);font-weight:700;}
+.nm{font-size:22px;font-weight:700;color:var(--green);margin-top:12px;}
+.nm small{display:block;font-size:15px;font-weight:400;color:#44524b;}
+.prof{font-size:15px;color:#44524b;text-align:left;margin-top:12px;line-height:1.8;}
+.loc{font-size:16px;color:var(--ink);margin-top:12px;}
+.btns{display:grid;gap:10px;margin-top:16px;}
+.btn{display:block;text-decoration:none;font-size:18px;font-weight:700;padding:13px 10px;border-radius:10px;}
+.btn.line{background:var(--green);color:#fff;}
+.btn.map{background:#fff;color:var(--green);border:2px solid var(--green);}
+@media (prefers-color-scheme: dark){html,body,.wrap{background:#ffffff !important;color:#22302a !important;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 表紙 -->
+  <header class="cover">
+    <div class="eyebrow">SANJO KENKO-DO</div>
+    <h1>施術報告書</h1>
+    <div class="rule"></div>
+    <div class="name">富野<small>様</small></div>
+    <div class="date">2026年12月10日（木）</div>
+    <div class="catch">胸の前がゆるんで、<br>体がふっと休まりました。</div>
+  </header>
+
+  <p class="disc">※本日の施術で触れた場所だけを記録したものです。症状の背景には、さまざまな要素が複雑に関わっています。</p>
+
+  <nav class="toc">
+    <h2>今日の報告は、4つの話です</h2>
+    <ul>
+      <li><b>1</b>来たときの体</li>
+      <li><b>2</b>変わったところ</li>
+      <li><b>3</b>ゆるめた4か所</li>
+      <li><b>4</b>これからの一つ</li>
+    </ul>
+  </nav>
+
+  <!-- 第1部 -->
+  <section class="part">
+    <span class="pill">第1部</span>
+    <h2>来たとき、<br>標準からはなれていた順</h2>
+
+    <svg viewBox="0 62 360 250" role="img" aria-label="来たときの測定を一枚にまとめた丸いグラフ">
+      <!-- 軸 -->
+      <g stroke="#d9ded9" stroke-width="1.5">
+        <line x1="180" y1="180" x2="180" y2="60"/>
+        <line x1="180" y1="180" x2="284" y2="120"/>
+        <line x1="180" y1="180" x2="284" y2="240"/>
+        <line x1="180" y1="180" x2="180" y2="270"/>
+        <line x1="180" y1="180" x2="102" y2="225"/>
+        <line x1="180" y1="180" x2="102" y2="135"/>
+      </g>
+      <!-- 標準の輪 -->
+      <circle cx="180" cy="180" r="78" fill="none" stroke="#2f8f5b" stroke-width="7"/>
+      <!-- 今日の線 -->
+      <polygon points="180,152.7 281.3,121.5 273.2,233.8 180,228.4 127.3,210.4 112.5,141" fill="#c2661f" fill-opacity="0.13" stroke="#c2661f" stroke-width="3.5" stroke-linejoin="round"/>
+      <!-- 順位の番号 -->
+      <g font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">
+        <circle cx="180" cy="152.7" r="12.5" fill="#c2661f"/><text x="180" y="158">1</text>
+        <circle cx="281.3" cy="121.5" r="12.5" fill="#c2661f"/><text x="281.3" y="126.8">2</text>
+        <circle cx="273.2" cy="233.8" r="12.5" fill="#c2661f"/><text x="273.2" y="239.1">3</text>
+        <circle cx="180" cy="228.4" r="12.5" fill="#c2661f"/><text x="180" y="233.7">4</text>
+        <circle cx="127.3" cy="210.4" r="12.5" fill="#c2661f"/><text x="127.3" y="215.7">5</text>
+      </g>
+      <circle cx="112.5" cy="141" r="7" fill="#2f8f5b" stroke="#ffffff" stroke-width="2"/>
+      <!-- 名前 -->
+      <g font-size="16" font-weight="700" fill="#22302a" text-anchor="middle">
+        <text x="180" y="84">守る力</text>
+        <text x="312" y="108">肝</text>
+        <text x="316" y="262">燃やす力</text>
+        <text x="180" y="300">体の電池</text>
+        <text x="62" y="268">左右のつりあい</text>
+        <text x="74" y="118">心</text>
+      </g>
+    </svg>
+    <div class="legend"><span><i class="lg-ring"></i>標準</span><span><i class="lg-line"></i>今日</span></div>
+    <p class="inout">輪の内がわ＝少なめ　外がわ＝多め</p>
+
+    <ul class="rank">
+      <li><b>1位</b>守る力が、かなり少なめだった</li>
+      <li><b>2位</b>肝が、かなりがんばっていた</li>
+      <li><b>3位</b>燃やす力が、多めだった</li>
+      <li><b>4位</b>体の電池が、減っていた</li>
+      <li><b>5位</b>左右のつりあいが、右よりだった</li>
+    </ul>
+    <div class="okline"><b>○</b>心は、元気でした</div>
+    <p class="tiny">※測定は、病気の判定ではありません。</p>
+  </section>
+
+  <!-- 第2部 -->
+  <section class="part">
+    <span class="pill">第2部</span>
+    <h2>変わったところ<small>大きく変わった順</small></h2>
+
+    <div class="item">
+      <h3><b>1位</b>左の、首から肩への線</h3>
+      <div class="pair">
+        <div class="fig">
+          <svg viewBox="0 0 150 132" role="img" aria-label="施術前。左の肩の線が急">
+            <ellipse cx="75" cy="32" rx="24" ry="27" fill="#eef1ee" stroke="#6b7a72" stroke-width="2.5"/>
+            <path d="M63 57 L61 79 M87 57 L89 79" stroke="#6b7a72" stroke-width="4" stroke-linecap="round" fill="none"/>
+            <path d="M89 79 Q106 84 139 104" stroke="#6b7a72" stroke-width="5" stroke-linecap="round" fill="none"/>
+            <path d="M61 79 Q46 86 11 114" stroke="#4f6f95" stroke-width="7" stroke-linecap="round" fill="none"/>
+            <text x="20" y="128" font-size="14" font-weight="700" fill="#22302a" text-anchor="middle">左</text>
+            <text x="130" y="128" font-size="14" font-weight="700" fill="#22302a" text-anchor="middle">右</text>
+          </svg>
+          <span class="tag b">施術前</span>
+        </div>
+        <div class="arrow">→</div>
+        <div class="fig">
+          <svg viewBox="0 0 150 132" role="img" aria-label="施術後。左の肩の線がなだらか">
+            <ellipse cx="75" cy="32" rx="24" ry="27" fill="#eef1ee" stroke="#6b7a72" stroke-width="2.5"/>
+            <path d="M63 57 L61 79 M87 57 L89 79" stroke="#6b7a72" stroke-width="4" stroke-linecap="round" fill="none"/>
+            <path d="M89 79 Q106 84 139 104" stroke="#6b7a72" stroke-width="5" stroke-linecap="round" fill="none"/>
+            <path d="M61 79 Q46 86 11 114" stroke="#4f6f95" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 7" fill="none"/>
+            <path d="M61 79 Q42 82 11 98" stroke="#2f8f5b" stroke-width="7" stroke-linecap="round" fill="none"/>
+            <text x="20" y="128" font-size="14" font-weight="700" fill="#22302a" text-anchor="middle">左</text>
+            <text x="130" y="128" font-size="14" font-weight="700" fill="#22302a" text-anchor="middle">右</text>
+          </svg>
+          <span class="tag a">施術後</span>
+        </div>
+      </div>
+      <p class="one">なだらかに、なりました</p>
+    </div>
+
+    <div class="item">
+      <h3><b>2位</b>首の付け根</h3>
+      <div class="pair">
+        <div class="fig">
+          <svg viewBox="0 0 150 132" role="img" aria-label="施術前。首の付け根が広い">
+            <ellipse cx="75" cy="32" rx="24" ry="27" fill="#eef1ee" stroke="#6b7a72" stroke-width="2.5"/>
+            <path d="M61 56 Q58 72 47 88 M89 56 Q92 72 103 88" stroke="#4f6f95" stroke-width="7" stroke-linecap="round" fill="none"/>
+            <path d="M47 88 Q36 92 12 106 M103 88 Q114 92 138 106" stroke="#6b7a72" stroke-width="5" stroke-linecap="round" fill="none"/>
+          </svg>
+          <span class="tag b">施術前</span>
+        </div>
+        <div class="arrow">→</div>
+        <div class="fig">
+          <svg viewBox="0 0 150 132" role="img" aria-label="施術後。首の付け根が少しすっきり">
+            <ellipse cx="75" cy="32" rx="24" ry="27" fill="#eef1ee" stroke="#6b7a72" stroke-width="2.5"/>
+            <path d="M61 56 Q58 72 47 88 M89 56 Q92 72 103 88" stroke="#4f6f95" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 7" fill="none"/>
+            <path d="M62 56 Q61 72 56 88 M88 56 Q89 72 94 88" stroke="#2f8f5b" stroke-width="7" stroke-linecap="round" fill="none"/>
+            <path d="M56 88 Q40 92 12 106 M94 88 Q110 92 138 106" stroke="#6b7a72" stroke-width="5" stroke-linecap="round" fill="none"/>
+          </svg>
+          <span class="tag a">施術後</span>
+        </div>
+      </div>
+      <p class="one">少し、すっきりしました</p>
+    </div>
+  </section>
+
+  <!-- 第3部 -->
+  <section class="part">
+    <span class="pill">第3部</span>
+    <h2>ゆるめた4か所<small>かたかった順</small></h2>
+
+    <div class="maps">
+      <div>
+        <svg viewBox="0 0 150 262" role="img" aria-label="背中から見た体の図。1は右のあばら、2は右の骨盤のふち、3は首">
+          <text x="14" y="20" font-size="15" font-weight="700" fill="#22302a" text-anchor="middle">左</text>
+          <text x="136" y="20" font-size="15" font-weight="700" fill="#22302a" text-anchor="middle">右</text>
+          <g fill="#eef1ee" stroke="#8a968f" stroke-width="2.5" stroke-linejoin="round">
+            <path d="M40 66 L22 150" stroke-width="13" stroke-linecap="round" stroke="#dfe4df"/>
+            <path d="M110 66 L128 150" stroke-width="13" stroke-linecap="round" stroke="#dfe4df"/>
+            <path d="M58 172 L55 248" stroke-width="20" stroke-linecap="round" stroke="#dfe4df"/>
+            <path d="M92 172 L95 248" stroke-width="20" stroke-linecap="round" stroke="#dfe4df"/>
+            <rect x="67" y="42" width="16" height="18" rx="4"/>
+            <path d="M38 62 Q75 52 112 62 L117 126 Q114 152 114 174 L36 174 Q36 152 33 126 Z"/>
+            <circle cx="75" cy="27" r="18"/>
+          </g>
+          <line x1="75" y1="66" x2="75" y2="168" stroke="#b9c2bc" stroke-width="2" stroke-dasharray="4 5"/>
+          <g font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">
+            <circle cx="98" cy="104" r="14" fill="#c2661f"/><text x="98" y="109.8">1</text>
+            <circle cx="102" cy="158" r="14" fill="#c2661f"/><text x="102" y="163.8">2</text>
+            <circle cx="75" cy="51" r="14" fill="#c2661f"/><text x="75" y="56.8">3</text>
+          </g>
+        </svg>
+        <p class="cap">背中から見た図</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 150 262" role="img" aria-label="前から見た体の図。4は胸の前">
+          <g fill="#eef1ee" stroke="#8a968f" stroke-width="2.5" stroke-linejoin="round">
+            <path d="M40 66 L22 150" stroke-width="13" stroke-linecap="round" stroke="#dfe4df"/>
+            <path d="M110 66 L128 150" stroke-width="13" stroke-linecap="round" stroke="#dfe4df"/>
+            <path d="M58 172 L55 248" stroke-width="20" stroke-linecap="round" stroke="#dfe4df"/>
+            <path d="M92 172 L95 248" stroke-width="20" stroke-linecap="round" stroke="#dfe4df"/>
+            <rect x="67" y="42" width="16" height="18" rx="4"/>
+            <path d="M38 62 Q75 52 112 62 L117 126 Q114 152 114 174 L36 174 Q36 152 33 126 Z"/>
+            <circle cx="75" cy="27" r="18"/>
+          </g>
+          <path d="M52 74 Q75 82 98 74" fill="none" stroke="#b9c2bc" stroke-width="2"/>
+          <g font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">
+            <circle cx="75" cy="100" r="14" fill="#c2661f"/><text x="75" y="105.8">4</text>
+          </g>
+        </svg>
+        <p class="cap">前から見た図</p>
+      </div>
+    </div>
+
+    <!-- 1 -->
+    <div class="item">
+      <h3><b class="num">1</b>右のあばら（背中がわ）</h3>
+      <div class="pair">
+        <div class="fig">
+          <svg viewBox="0 0 150 122" role="img" aria-label="施術前。右のあばらの背中がわが盛り上がっている">
+            <path d="M34 12 Q75 4 116 12 L120 78 Q118 96 118 112 L32 112 Q32 96 30 78 Z" fill="#eef1ee" stroke="#8a968f" stroke-width="2.5"/>
+            <line x1="75" y1="14" x2="75" y2="108" stroke="#b9c2bc" stroke-width="2" stroke-dasharray="4 5"/>
+            <ellipse cx="97" cy="60" rx="18" ry="27" fill="#4f6f95" fill-opacity="0.28" stroke="#4f6f95" stroke-width="3"/>
+            <ellipse cx="97" cy="60" rx="11" ry="17" fill="#4f6f95" fill-opacity="0.45" stroke="#4f6f95" stroke-width="2.5"/>
+            <ellipse cx="97" cy="60" rx="4.5" ry="7" fill="#4f6f95"/>
+            <text x="16" y="118" font-size="14" font-weight="700" fill="#22302a" text-anchor="middle">左</text>
+            <text x="134" y="118" font-size="14" font-weight="700" fill="#22302a" text-anchor="middle">右</text>
+          </svg>
+          <span class="tag b">施術前</span>
+        </div>
+        <div class="arrow">→</div>
+        <div class="fig">
+          <svg viewBox="0 0 150 122" role="img" aria-label="施術後。盛り上がりがゆるんだ">
+            <path d="M34 12 Q75 4 116 12 L120 78 Q118 96 118 112 L32 112 Q32 96 30 78 Z" fill="#eef1ee" stroke="#8a968f" stroke-width="2.5"/>
+            <line x1="75" y1="14" x2="75" y2="108" stroke="#b9c2bc" stroke-width="2" stroke-dasharray="4 5"/>
+            <ellipse cx="97" cy="60" rx="18" ry="27" fill="#2f8f5b" fill-opacity="0.12" stroke="#2f8f5b" stroke-width="3" stroke-dasharray="5 6"/>
+            <text x="16" y="118" font-size="14" font-weight="700" fill="#22302a" text-anchor="middle">左</text>
+            <text x="134" y="118" font-size="14" font-weight="700" fill="#22302a" text-anchor="middle">右</text>
+          </svg>
+          <span class="tag a">施術後</span>
+        </div>
+      </div>
+      <p class="one">盛り上がりが、ゆるみました</p>
+    </div>
+
+    <!-- 2 -->
+    <div class="item">
+      <h3><b class="num">2</b>右の骨盤のふち</h3>
+      <div class="pair">
+        <div class="fig">
+          <svg viewBox="0 0 150 122" role="img" aria-label="施術前。右の骨盤のふちが盛り上がっている">
+            <path d="M40 6 L110 6 L112 46 Q124 62 124 112 L26 112 Q26 62 38 46 Z" fill="#eef1ee" stroke="#8a968f" stroke-width="2.5"/>
+            <line x1="75" y1="8" x2="75" y2="108" stroke="#b9c2bc" stroke-width="2" stroke-dasharray="4 5"/>
+            <path d="M36 62 Q56 50 75 60 Q94 50 114 62" fill="none" stroke="#b9c2bc" stroke-width="2.5"/>
+            <ellipse cx="100" cy="56" rx="19" ry="13" fill="#4f6f95" fill-opacity="0.28" stroke="#4f6f95" stroke-width="3"/>
+            <ellipse cx="100" cy="56" rx="11" ry="7.5" fill="#4f6f95" fill-opacity="0.5" stroke="#4f6f95" stroke-width="2.5"/>
+            <text x="14" y="118" font-size="14" font-weight="700" fill="#22302a" text-anchor="middle">左</text>
+            <text x="136" y="118" font-size="14" font-weight="700" fill="#22302a" text-anchor="middle">右</text>
+          </svg>
+          <span class="tag b">施術前</span>
+        </div>
+        <div class="arrow">→</div>
+        <div class="fig">
+          <svg viewBox="0 0 150 122" role="img" aria-label="施術後。盛り上がりがゆるんだ">
+            <path d="M40 6 L110 6 L112 46 Q124 62 124 112 L26 112 Q26 62 38 46 Z" fill="#eef1ee" stroke="#8a968f" stroke-width="2.5"/>
+            <line x1="75" y1="8" x2="75" y2="108" stroke="#b9c2bc" stroke-width="2" stroke-dasharray="4 5"/>
+            <path d="M36 62 Q56 50 75 60 Q94 50 114 62" fill="none" stroke="#b9c2bc" stroke-width="2.5"/>
+            <ellipse cx="100" cy="56" rx="19" ry="13" fill="#2f8f5b" fill-opacity="0.12" stroke="#2f8f5b" stroke-width="3" stroke-dasharray="5 6"/>
+            <text x="14" y="118" font-size="14" font-weight="700" fill="#22302a" text-anchor="middle">左</text>
+            <text x="136" y="118" font-size="14" font-weight="700" fill="#22302a" text-anchor="middle">右</text>
+          </svg>
+          <span class="tag a">施術後</span>
+        </div>
+      </div>
+      <p class="one">こちらも、ゆるみました</p>
+    </div>
+
+    <!-- 3 -->
+    <div class="item">
+      <h3><b class="num">3</b>首</h3>
+      <div class="pair">
+        <div class="fig">
+          <svg viewBox="0 0 150 122" role="img" aria-label="施術前。首がギザギザで、右がわに違和感">
+            <path d="M52 44 L52 92 Q30 96 8 108 L142 108 Q120 96 98 92 L98 44 Z" fill="#eef1ee" stroke="#8a968f" stroke-width="2.5" stroke-linejoin="round"/>
+            <ellipse cx="75" cy="26" rx="31" ry="24" fill="#dfe4df" stroke="#8a968f" stroke-width="2.5"/>
+            <ellipse cx="89" cy="70" rx="7.5" ry="19" fill="#c2661f" fill-opacity="0.45" stroke="#c2661f" stroke-width="2"/>
+            <polyline points="75,50 66,59 82,68 66,77 82,86 75,95" fill="none" stroke="#4f6f95" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+            <text x="20" y="92" font-size="14" font-weight="700" fill="#22302a" text-anchor="middle">左</text>
+            <text x="130" y="92" font-size="14" font-weight="700" fill="#22302a" text-anchor="middle">右</text>
+          </svg>
+          <span class="tag b">施術前</span>
+        </div>
+        <div class="arrow">→</div>
+        <div class="fig">
+          <svg viewBox="0 0 150 122" role="img" aria-label="施術後。首がまっすぐ">
+            <path d="M52 44 L52 92 Q30 96 8 108 L142 108 Q120 96 98 92 L98 44 Z" fill="#eef1ee" stroke="#8a968f" stroke-width="2.5" stroke-linejoin="round"/>
+            <ellipse cx="75" cy="26" rx="31" ry="24" fill="#dfe4df" stroke="#8a968f" stroke-width="2.5"/>
+            <line x1="75" y1="50" x2="75" y2="95" stroke="#2f8f5b" stroke-width="6" stroke-linecap="round"/>
+            <text x="20" y="92" font-size="14" font-weight="700" fill="#22302a" text-anchor="middle">左</text>
+            <text x="130" y="92" font-size="14" font-weight="700" fill="#22302a" text-anchor="middle">右</text>
+          </svg>
+          <span class="tag a">施術後</span>
+        </div>
+      </div>
+      <p class="one">ギザギザが、まっすぐに</p>
+    </div>
+
+    <!-- 4 -->
+    <div class="item">
+      <h3><b class="num">4</b>胸の前</h3>
+      <div class="pair">
+        <div class="fig">
+          <svg viewBox="0 0 150 122" role="img" aria-label="施術前。胸の前がかたく、ちぢんでいる">
+            <path d="M34 12 Q75 4 116 12 L120 78 Q118 96 118 112 L32 112 Q32 96 30 78 Z" fill="#eef1ee" stroke="#8a968f" stroke-width="2.5"/>
+            <g fill="none" stroke="#4f6f95" stroke-width="4" stroke-linecap="round">
+              <path d="M56 36 Q75 42 94 36"/><path d="M54 50 Q75 56 96 50"/><path d="M54 64 Q75 70 96 64"/><path d="M56 78 Q75 84 94 78"/>
+              <line x1="75" y1="28" x2="75" y2="88"/>
+            </g>
+            <g fill="#4f6f95" stroke="#4f6f95" stroke-width="3.5" stroke-linecap="round">
+              <line x1="34" y1="57" x2="44" y2="57"/><path d="M50 57 L42 51 L42 63 Z" stroke-width="1"/>
+              <line x1="116" y1="57" x2="106" y2="57"/><path d="M100 57 L108 51 L108 63 Z" stroke-width="1"/>
+            </g>
+          </svg>
+          <span class="tag b">施術前</span>
+        </div>
+        <div class="arrow">→</div>
+        <div class="fig">
+          <svg viewBox="0 0 150 122" role="img" aria-label="施術後。胸の前がひろがった">
+            <path d="M34 12 Q75 4 116 12 L120 78 Q118 96 118 112 L32 112 Q32 96 30 78 Z" fill="#eef1ee" stroke="#8a968f" stroke-width="2.5"/>
+            <g fill="none" stroke="#2f8f5b" stroke-width="4" stroke-linecap="round">
+              <path d="M44 32 Q75 44 106 32"/><path d="M41 49 Q75 61 109 49"/><path d="M41 66 Q75 78 109 66"/><path d="M44 83 Q75 95 106 83"/>
+              <line x1="75" y1="26" x2="75" y2="96"/>
+            </g>
+          </svg>
+          <span class="tag a">施術後</span>
+        </div>
+      </div>
+      <p class="one">ふわっと、ひろがりました</p>
+    </div>
+
+    <div class="safe">
+      <div class="l1">安心してください。</div>
+      <div class="l2">4か所とも、<br>とても良くなっています。</div>
+    </div>
+  </section>
+
+  <!-- 第4部 -->
+  <section class="part">
+    <span class="pill">第4部</span>
+    <h2>これからの一つ</h2>
+    <svg viewBox="0 0 340 150" role="img" aria-label="ふとんの中で、長く息をはいている絵">
+      <rect x="20" y="104" width="300" height="20" rx="10" fill="#dfe4df"/>
+      <rect x="34" y="84" width="74" height="24" rx="12" fill="#ffffff" stroke="#8a968f" stroke-width="2.5"/>
+      <circle cx="78" cy="74" r="20" fill="#eef1ee" stroke="#8a968f" stroke-width="2.5"/>
+      <path d="M100 108 Q104 70 150 70 L290 78 Q312 82 312 108 Z" fill="#1f4d3a"/>
+      <path d="M70 76 Q76 80 82 76" fill="none" stroke="#6b7a72" stroke-width="2.5" stroke-linecap="round"/>
+      <g fill="none" stroke="#a8822a" stroke-width="4" stroke-linecap="round">
+        <path d="M100 56 Q116 44 132 52 T164 46"/>
+        <path d="M110 38 Q128 26 146 34 T182 26"/>
+        <path d="M128 20 Q146 8 164 16 T200 8"/>
+      </g>
+      <text x="262" y="44" font-size="26" font-weight="700" fill="#a8822a" text-anchor="middle">ふーっ</text>
+    </svg>
+    <p class="one" style="font-size:21px;margin-top:16px;">ふとんに入ったら、<br>長く息をはく。3回だけ。</p>
+  </section>
+
+  <!-- 最後の絵 -->
+  <section class="final">
+    <div class="pair">
+      <div class="fig">
+        <svg viewBox="0 0 140 140" role="img" aria-label="施術前。途切れた輪">
+          <circle cx="70" cy="70" r="48" fill="none" stroke="#4f6f95" stroke-width="14" stroke-linecap="round" stroke-dasharray="52 49"/>
+        </svg>
+        <span class="tag b">施術前</span>
+      </div>
+      <div class="arrow">→</div>
+      <div class="fig">
+        <svg viewBox="0 0 140 140" role="img" aria-label="施術後。つながった輪">
+          <circle cx="70" cy="70" r="48" fill="none" stroke="#2f8f5b" stroke-width="14"/>
+          <circle cx="70" cy="70" r="60" fill="none" stroke="#a8822a" stroke-width="2.5"/>
+        </svg>
+        <span class="tag a">施術後</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="theory">神経反射入力装置論</div>
+    <div class="nm">谷 弘誠<small>柔道整復師／三条健康堂接骨院 院長</small></div>
+    <p class="prof">柔道整復師。三条健康堂接骨院 院長。香川県高松市にて30年間、延べ1万人以上の施術を行う。年間約200冊の読書を続け、noteメンバーシップ「50代からの教養ノート」を主宰。</p>
+    <div class="loc">香川県高松市由良町・由良川東公園のそば</div>
+    <div class="btns">
+      <a class="btn line" href="https://lin.ee/dwRtwDv">LINE</a>
+      <a class="btn map" href="https://maps.app.goo.gl/KSWnwyvzUj99aT2Y6">Googleマップ</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
