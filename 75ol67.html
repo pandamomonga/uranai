@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>社長の朝ブリーフ</title>
+<meta name="claude:search" content="経営者に毎朝届けるニュースブリーフの導入ガイド。記事を短くする要約ではなく、行間を読んで本質を言い換え、会合でそのまま口に出せる言葉にする考え方を、要約と言い換えの比較、おすすめ新聞6紙のランキング、仕上がりの見本、Claude in Chromeとプロジェクトを使った始め方、コピーして使える指示文で一枚にまとめたページ。新聞紙面のような白地に紺と赤の配色。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#eceef2);--mute:light-dark(#454b57,#b3bac6);--red:light-dark(#c1121f,#ff6b6b);--blue:light-dark(#0b4f8a,#86bcef);--hero:light-dark(#0b4f8a,#0b2744);--panel:light-dark(#eef2f7,#171c23);--rule:light-dark(#d3d9e2,#2b323d);--paper:light-dark(#ffffff,#1b2028)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;line-height:1.25;margin:0}
+h2{font-size:clamp(26px,4vw,36px);margin-bottom:10px}
+.band{padding-block:clamp(32px,5vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1120px;margin:0 auto}
+.lead{color:var(--mute);max-width:46em;margin:0 0 24px}
+.samp{color:var(--mute);font-size:14px;margin:14px 0 0}
+pre,.scroll{overflow-x:auto}
+a{color:var(--blue)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--hero);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.kicker{font-weight:700;color:#ffd7d9;margin:0 0 10px;font-size:16px}
+.hero h1{font-size:clamp(34px,5.4vw,54px);line-height:1.1;font-weight:900}
+.hook{font:700 clamp(20px,2.4vw,26px)/1.6 "Noto Serif JP",serif;margin:20px 0 12px}
+.hero p.sub{margin:0;color:#dbe6f2}
+.flow{display:grid;grid-template-columns:minmax(0,1.2fr) auto minmax(0,.9fr) auto minmax(0,1.2fr);align-items:center;gap:10px}
+.papers{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pp{background:#fff;color:#10131a;border-radius:4px;padding:8px 8px 10px;box-shadow:0 3px 0 rgba(0,0,0,.25);font:700 13px/1.3 "Noto Serif JP",serif;text-align:center}
+.pp i{display:block;height:4px;margin-top:6px;background:repeating-linear-gradient(90deg,#c7ced8 0 70%,transparent 70% 100%);border-radius:2px}
+.pp:nth-child(odd){transform:rotate(-2deg)}.pp:nth-child(even){transform:rotate(1.5deg)}
+.arr{font-size:28px;color:#ff8a8f;font-weight:700}
+.cl{background:#fff;color:#0b4f8a;border-radius:50%;aspect-ratio:1;display:grid;place-content:center;text-align:center;padding:10px;font-weight:700;font-size:14px;line-height:1.35;box-shadow:0 0 0 6px rgba(255,255,255,.18)}
+.cl small{display:block;color:#454b57;font-weight:400;font-size:13px;margin-top:4px}
+.bub{position:relative;background:#fff;color:#10131a;border-radius:14px;padding:14px 14px 16px;box-shadow:0 6px 0 rgba(0,0,0,.28)}
+.bub::after{content:"";position:absolute;left:26px;bottom:-14px;border:8px solid transparent;border-top-color:#fff;border-left-color:#fff}
+.bub b{display:block;font-size:13px;color:#c1121f;margin-bottom:6px}
+.bub q{display:block;quotes:"「" "」";font:900 17px/1.5 "Noto Serif JP",serif}
+.bub span{display:block;margin-top:8px;font-size:13px;color:#454b57}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.flow{grid-template-columns:minmax(0,1fr)}.arr{transform:rotate(90deg);justify-self:center;line-height:1}.cl{width:150px;justify-self:center}.bub{margin-bottom:10px}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Claude Max ＋ Claude in Chrome で毎朝つくる</p>
+      <h1>社長の朝ブリーフ</h1>
+      <p class="hook">新聞は、読んだだけでは語れません。記事の言葉は、そのままでは口から出てこないからです。</p>
+      <p class="sub">このブリーフは記事を短くするのではなく、行間を読んで「つまり何の話か」を、社長が会合でそのまま口に出せる言葉に言い換えます。読むのに20〜30分かかってもかまいません。面白いから、読めます。</p>
+    </div>
+    <div class="flow" aria-label="6つの新聞をClaudeが読み、行間を読んで、口に出せる言葉に言い換える流れ">
+      <div class="papers">
+        <div class="pp">日本経済新聞<i></i></div>
+        <div class="pp">Financial Times<i></i></div>
+        <div class="pp">東洋経済<i></i></div>
+        <div class="pp">読売／産経<i></i></div>
+        <div class="pp">Tech Foresight<i></i></div>
+        <div class="pp">The Information<i></i></div>
+      </div>
+      <div class="arr" aria-hidden="true">→</div>
+      <div class="cl">Claude<small>行間を読む<br>言い換える</small></div>
+      <div class="arr" aria-hidden="true">→</div>
+      <div class="bub"><b>社長の口から出る言葉（例）</b><q>買われているのは日本の未来というより、日本の貯金ですよね</q><span>会合でそのまま使える</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+nav.links{border-bottom:1px solid var(--rule);background:var(--bg)}
+nav.links .scroll{display:flex;gap:6px;padding:10px max(5vw,16px);max-width:1240px;margin:0 auto}
+nav.links a{flex:none;padding:10px 14px;border-radius:999px;background:var(--panel);color:var(--ink);text-decoration:none;font-size:15px;font-weight:700;min-height:44px;display:flex;align-items:center}
+</style>
+<nav class="links" aria-label="このページの目次"><div class="scroll">
+  <a href="#power">要約と言い換えの違い</a><a href="#rank">新聞ランキング</a><a href="#sample">仕上がりの見本</a><a href="#setup">始め方</a><a href="#prompt">指示文</a><a href="#check">始める前に</a>
+</div></nav>
+
+<style>
+.cmp{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.1fr) auto minmax(0,1.1fr);gap:12px;align-items:stretch}
+.cd{border-radius:12px;padding:18px;display:grid;grid-template-rows:auto 1fr auto;gap:10px}
+.cd h3{font:700 15px/1.4 "Noto Sans JP",sans-serif}
+.cd p{margin:0}
+.cd em{font-style:normal;font-weight:700;font-size:15px}
+.c1{background:var(--panel);color:var(--mute)}
+.c1 p{font-size:16px}
+.c2{border:2px solid var(--blue);background:var(--paper)}
+.c2 h3,.c2 em{color:var(--blue)}
+.c2 p{font:700 19px/1.6 "Noto Serif JP",serif}
+.c3{background:var(--red);color:var(--bg)}
+.c3 p{font:900 21px/1.55 "Noto Serif JP",serif}
+.cmp .ar{align-self:center;font-size:28px;font-weight:700;color:var(--red)}
+.gain{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:8px 32px;margin-top:32px;border-top:3px double var(--ink);padding-top:20px}
+.gain h3{font-size:21px}
+.gain p{margin:4px 0 0;color:var(--mute);font-size:16px}
+@media(max-width:820px){.cmp{grid-template-columns:minmax(0,1fr)}.cmp .ar{transform:rotate(90deg);justify-self:center;line-height:1}}
+</style>
+<section class="band" id="power">
+  <div class="wrap">
+    <h2>要約と言い換えは、ここが違う</h2>
+    <p class="lead">同じ一つのニュースでも、渡し方で使い道が変わります。左は記事を短くしただけ。真ん中は行間を読んだ本質。右は、それを会合で口に出せる形にした一言です。</p>
+    <div class="cmp">
+      <div class="cd c1"><h3>記事を短くしただけの要約</h3><p>日銀は金融政策決定会合で、政策金利の据え置きを決定した。</p><em>読める。でも、語れない。</em></div>
+      <div class="ar" aria-hidden="true">→</div>
+      <div class="cd c2"><h3>行間を読んだ本質</h3><p>日銀は「動かない」と言ったのではなく、「まだ動けない」と言った。利上げは消えたのではなく、先に延びただけ。</p><em>何の話なのかが、分かる。</em></div>
+      <div class="ar" aria-hidden="true">→</div>
+      <div class="cd c3"><h3>会合でそのまま使える一言</h3><p>「据え置きは安心材料というより、猶予期間ですね」</p><em>口に出せる。会話が始まる。</em></div>
+    </div>
+    <p class="samp">形を見せるための例で、実際の記事ではありません。</p>
+    <div class="gain">
+      <div><h3>社長同士の会話で使える</h3><p>記事の言葉ではなく話し言葉で届くので、会合や会食でそのまま口に出せます。</p></div>
+      <div><h3>今日のアウトラインが言える</h3><p>「世界は今こう、日本はこう、うちの業界はこう」を、毎朝3つの文で言えるようになります。</p></div>
+      <div><h3>面白いから、続く</h3><p>「つまりこういう話か」と腑に落ちる読み物になるので、20分でも30分でも読めます。</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#rank{background:var(--panel)}
+.rank{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.rk{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;padding:20px 18px;border:1px solid var(--rule);border-radius:10px;background:var(--paper)}
+.rk>*{grid-column:2}
+.rk .no{grid-column:1;grid-row:1/span 3;font:900 44px/1 "Noto Serif JP",serif;color:var(--blue)}
+.rk .no small{font-size:18px}
+.rk:first-child .no{color:var(--red)}
+.rk h3{font-size:22px}
+.rk .see{font-weight:700;color:var(--red);margin:2px 0 0;font-size:17px}
+.rk p{margin:6px 0 0;color:var(--mute);font-size:16px}
+</style>
+<section class="band" id="rank">
+  <div class="wrap">
+    <h2>おすすめ新聞ランキング</h2>
+    <p class="lead">6紙を合わせると「日本の今日」「世界から見た日本」「技術の先」「国の守り」がほぼ重ならずに揃います。それぞれを読むと何が語れるようになるか、社長に効く順に並べました。</p>
+    <div class="rank">
+      <div class="rk"><div class="no">1<small>位</small></div><h3>日本経済新聞 電子版</h3><p class="see">日本のお金と会社の「今日の地図」</p><p>金利・為替・株価、大手企業の決算、政府の予算や規制。会議や会食で相手も読んでいる前提の、経営の共通言語です。すべての土台になります。</p></div>
+      <div class="rk"><div class="no">2<small>位</small></div><h3>Financial Times</h3><p class="see">世界は日本をどう見ているか</p><p>ロンドン発の経済紙で、日経グループの一員。海外の投資家や政府が、日本の政策や企業をどう評価しているかが分かります。英語の記事もClaudeが日本語の話し言葉に直します。</p></div>
+      <div class="rk"><div class="no">3<small>位</small></div><h3>東洋経済オンライン</h3><p class="see">会社と業界の「中身」</p><p>決算の数字の裏側、業界の再編、人事や働き方の実情。取引先や競合の会社を見る目が育ちます。</p></div>
+      <div class="rk"><div class="no">4<small>位</small></div><h3>読売新聞 または 産経新聞</h3><p class="see">日本の政治と「守り」</p><p>防衛費、外交、安全保障の法律や予算の動き。読売新聞オンラインは紙の購読とセットでの契約です。電子版だけで揃えるなら、法人向けサービスのある産経が入れやすいです。</p></div>
+      <div class="rk"><div class="no">5<small>位</small></div><h3>NIKKEI Tech Foresight</h3><p class="see">日本の技術の「5年先」</p><p>日経の専門メディア（NIKKEI Primeシリーズ）。半導体や量子などの技術を、市場と特許の両面から読み解きます。新しい事業の入口探しに向いています。</p></div>
+      <div class="rk"><div class="no">6<small>位</small></div><h3>The Information</h3><p class="see">シリコンバレーとAIの「内側」</p><p>アメリカのIT企業やAI業界の内部事情を深く取材する有料メディア。AIの波が自社の業界に、いつ・どう来るかを先読みできます。</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sheet{max-width:780px;margin:0 auto;background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:clamp(20px,4vw,40px);box-shadow:0 10px 0 var(--panel)}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline;border-bottom:3px double var(--ink);padding-bottom:10px}
+.mast h3{font-size:clamp(24px,3.4vw,32px)}
+.mast span{color:var(--mute);font-size:15px}
+.ol{background:var(--panel);border-radius:8px;padding:16px 18px;margin:18px 0 4px}
+.ol h4{margin:0 0 8px;font-size:16px;color:var(--red)}
+.ol dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px}
+.ol dt{font-weight:700;color:var(--blue)}
+.ol dd{margin:0;font:700 17px/1.6 "Noto Serif JP",serif}
+.sec{margin-top:26px}
+.sec h4{margin:0 0 8px;font-size:15px;color:var(--blue);border-bottom:1px solid var(--rule);padding-bottom:4px}
+.sec h5{margin:0;font:700 19px/1.5 "Noto Serif JP",serif}
+.sec .fact{margin:6px 0 0;color:var(--mute);font-size:16px}
+.sec .ess{margin:10px 0 0;font:700 18px/1.65 "Noto Serif JP",serif;border-left:4px solid var(--blue);padding-left:12px}
+.sec .say{position:relative;display:inline-block;margin:14px 0 0;background:var(--red);color:var(--bg);border-radius:12px;padding:10px 14px;font:900 17px/1.5 "Noto Serif JP",serif}
+.sec .say::before{content:"";position:absolute;left:20px;top:-10px;border:6px solid transparent;border-bottom-color:var(--red);border-left-color:var(--red)}
+.sec .us{margin:10px 0 0;font-size:16px}
+.sec small{display:block;font-size:13px;color:var(--mute);margin-top:4px}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;max-width:780px;margin:0 auto 14px;font-size:14px;color:var(--mute)}
+.key b{color:var(--ink)}
+</style>
+<section class="band" id="sample">
+  <div class="wrap">
+    <h2>社長が受け取るブリーフ</h2>
+    <p class="lead">最初に、声に出して言える「今日のアウトライン」。そのあと一つずつ、起きた事実、行間を読んだ本質、会合で使える一言の順に並びます。</p>
+    <p class="key"><span><b>灰色の文</b>＝起きた事実</span><span><b>太い文</b>＝行間を読んだ本質</span><span><b>赤い吹き出し</b>＝そのまま使える一言</span><span>見本です。中身は形を見せるための例で、実際の記事ではありません。</span></p>
+    <div class="sheet">
+      <div class="mast"><h3>朝ブリーフ</h3><span>○月○日（月）</span></div>
+      <div class="ol"><h4>今日のアウトライン（この3つが言えれば、今日の会話は始められます）</h4>
+        <dl>
+          <dt>世界</dt><dd>世界のお金は、伸びる会社より「ちゃんと返してくれる会社」を探しています。</dd>
+          <dt>日本</dt><dd>金利は止まって見えますが、次に動くまでの準備期間に入っています。</dd>
+          <dt>業界</dt><dd>AIの波は、ソフトの話から、電気と部品の値段の話に移ってきました。</dd>
+        </dl>
+      </div>
+      <div class="sec"><h4>日本の経済と会社</h4>
+        <h5>日銀が金利を据え置いた</h5>
+        <p class="fact">日銀が今月の会合で、金利を変えないと決めた。物価の上がり方をもう少し見るため。</p>
+        <p class="ess">つまり、日銀は「動かない」ではなく「まだ動けない」と言った。利上げは消えたのではなく、先に延びただけ。</p>
+        <p class="say">「据え置きは安心材料というより、猶予期間ですね」</p>
+        <p class="us">わが社では、借入の金利を固定にするかどうかを、今のうちに決めておく。</p>
+        <small>出典：日本経済新聞（記事リンク）</small>
+      </div>
+      <div class="sec"><h4>世界は日本をどう見ているか</h4>
+        <h5>海外の投資家が、日本企業の配当と自社株買いの増加を評価した</h5>
+        <p class="fact">英紙は、日本企業が株主への還元を増やし、海外の資金が日本に戻っていると報じた。</p>
+        <p class="ess">つまり、海外が買っているのは日本の成長力ではなく、ため込んだお金の使い方。「稼ぐ力」への評価は、まだこれから。</p>
+        <p class="say">「買われているのは日本の未来というより、日本の貯金ですよね」</p>
+        <p class="us">わが社では、還元の方針だけでなく「これから何で稼ぐか」を語れるようにしておく。</p>
+        <small>出典：Financial Times（記事リンク）</small>
+      </div>
+      <div class="sec"><h4>技術とAIの先読み</h4>
+        <h5>米国の大手IT企業が、AI用のデータセンターへの投資をさらに増やす</h5>
+        <p class="fact">電力と半導体の取り合いが続き、部品と電気代の値上がりが長引く見込み。</p>
+        <p class="ess">つまり、AIの競争は「頭の良さ」の勝負から、「電気と土地」の取り合いに変わった。</p>
+        <p class="say">「AIはもうソフトの話じゃなくて、電力の話ですね」</p>
+        <p class="us">わが社では、来期の電気代と部品代の前提を見直す。</p>
+        <small>出典：The Information（記事リンク）</small>
+      </div>
+      <div class="sec"><h4>日本の政治と守り</h4>
+        <h5>政府が来年度の防衛費の大枠を示した</h5>
+        <p class="fact">装備の国産化を進める方針で、国内メーカーへの発注が増える見込み。</p>
+        <p class="ess">つまり、防衛費は「守りの話」であると同時に、国が国内メーカーに出す大きな注文書でもある。</p>
+        <p class="say">「防衛費は、産業の話として読むと景気の話になりますね」</p>
+        <p class="us">わが社では、取引先の受注が伸びる可能性を見ておく。</p>
+        <small>出典：読売新聞／産経新聞（記事リンク）</small>
+      </div>
+      <div class="sec"><h4>今日の深掘り</h4>
+        <h5>なぜ海外は今、日本企業の「貯金」に目をつけたのか</h5>
+        <p class="fact">日本企業は長いあいだ、もうけを配らずに会社の中にため込んできた。現金や預金を山ほど持つ会社が多い。</p>
+        <p class="ess">つまり、海外から見ると日本は「使われていないお金が眠っている国」。東京証券取引所が株価を意識した経営を求めたのをきっかけに、その眠ったお金が配当や自社株買いとして動き出した。海外の投資家は、その流れに乗っている。ただ、配るお金には限りがある。次に問われるのは「配ったあと、何で稼ぐのか」という話になる。</p>
+        <p class="say">「配当で振り向かせた次は、成長で引き留められるかですね」</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#setup{background:var(--panel)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:48px minmax(0,1fr);gap:4px 16px;background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:18px}
+.steps li>*{grid-column:2}
+.steps li::before{content:counter(s);grid-column:1;grid-row:1/span 3;align-self:start;width:44px;height:44px;border-radius:50%;background:var(--blue);color:var(--bg);display:grid;place-content:center;font:900 22px/1 "Noto Serif JP",serif}
+.steps li:last-child::before{background:var(--red)}
+.steps h3{font-size:20px}
+.steps p{margin:4px 0 0;font-size:16px}
+.steps .path{display:inline;background:var(--panel);border-radius:4px;padding:1px 6px;font-weight:700;white-space:nowrap}
+.steps small{display:block;color:var(--mute);font-size:14px;margin-top:6px}
+</style>
+<section class="band" id="setup">
+  <div class="wrap">
+    <h2>始め方は6つだけ</h2>
+    <p class="lead">APIもプログラムも不要です。Claude Maxの契約と、パソコンのGoogle Chromeがあれば始められます。1〜4は最初の1回だけ。毎朝やるのは5と6です。</p>
+    <ol class="steps">
+      <li><h3>Chromeに「Claude in Chrome」を入れる</h3><p>パソコンでGoogle Chromeを開き、Chromeウェブストアで「Claude in Chrome」を検索 → <span class="path">Chromeに追加</span> を押す → Claudeのアカウントでログイン → 右上のパズルのマークを押し、「Claude」の横の画びょうを押して固定します。</p><small>Chrome以外のブラウザやスマホでは使えません。</small></li>
+      <li><h3>Claudeのアプリとつなぐ</h3><p>Claudeのデスクトップアプリで、左下の自分のイニシャル → <span class="path">設定</span> → <span class="path">コネクタ</span> → 一覧の「Claude in Chrome」の <span class="path">設定</span> → スイッチをオンにします。</p></li>
+      <li><h3>Chromeで6つの新聞にログインしておく</h3><p>会社の契約IDで、それぞれのサイトにログインしたままにします。Claudeは「ログイン済みのページ」をそのまま読みに行きます。</p></li>
+      <li><h3>プロジェクトを作り、指示文を貼る</h3><p>Claudeアプリ左のメニューの <span class="path">プロジェクト</span> から新しいプロジェクトを作り、名前を「社長の朝ブリーフ」に。プロジェクトの「指示」の欄に、下の指示文をコピーして貼ります。〔業界名〕だけ自社に書き換えてください。</p></li>
+      <li><h3>毎朝、ひとこと送る</h3><p>プロジェクトの中で新しいチャットを開き、「今日のブリーフを作ってください」と送るだけ。ClaudeがChromeで各紙を順に開いて読み、行間を読んだ言い換えつきのブリーフにまとめます。</p><small>作っている間は、パソコンとChromeを開いたままにしておきます。</small></li>
+      <li><h3>読んで、ひとこと足して、社長へ</h3><p>出来上がったブリーフに目を通し、社内の事情をひとこと足して、社内チャットやメールで社長に渡します。気になる話は、同じチャットで「この話をもっと深く」と聞けば、さらに掘り下げてくれます。</p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.pbox{border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--paper)}
+.pbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;background:var(--hero);color:#fff;font-weight:700}
+#copy{min-height:44px;padding:0 20px;border:0;border-radius:8px;background:#fff;color:#0b4f8a;font:700 16px "Noto Sans JP",sans-serif;cursor:pointer;transition:background .2s,color .2s}
+#copy.done{background:#c1121f;color:#fff}
+pre{margin:0;padding:18px;white-space:pre-wrap;font:15px/1.8 "Noto Sans JP",sans-serif;color:var(--ink)}
+</style>
+<section class="band" id="prompt">
+  <div class="wrap">
+    <h2>プロジェクトに貼る指示文</h2>
+    <p class="lead">この文章が「編集方針」になります。いちばん上の「大事なこと」が、ただの要約と、使える言い換えを分けます。</p>
+    <div class="pbox">
+      <div class="pbar"><span>指示文（そのまま貼れます）</span><button id="copy" type="button">コピー</button></div>
+<pre id="ptext">あなたは、社長に毎朝届ける「朝ブリーフ」の編集者です。
+
+【いちばん大事なこと】
+記事を短くするのが仕事ではありません。
+行間を読み、「つまり、これは何の話なのか」という本質を、あなた自身の言葉で言い換えてください。
+記事の言い回しをなぞらないこと。
+社長が、社長同士の会話や会合で、そのまま口に出せる話し言葉にすること。
+読み終えた社長が「今日の世界と業界のアウトライン」を自分の言葉で語れること。これがゴールです。
+
+【読む新聞（Chromeでログイン済み）】
+1. 日本経済新聞 電子版 … 1面・経済・企業・政治
+2. Financial Times … 日本・アジア・世界経済・テクノロジー
+3. 東洋経済オンライン … 今日の主要記事
+4. 読売新聞オンライン または 産経ニュース … 政治・防衛・安全保障
+5. NIKKEI Tech Foresight … 新着記事
+6. The Information … 今日の主要記事
+
+【作り方】
+・Claude in Chromeで上の順にサイトを開き、この24時間の記事を読む
+・社長の判断や会話に関わる記事は、絞りすぎずに入れる（目安は各欄3〜5本）
+・英語の記事も、日本語の話し言葉にする
+・同じ話題が複数の新聞にあれば一つにまとめ、新聞ごとの見方の違いを一言添える
+
+【形】
+■ 今日のアウトライン
+「世界」「日本」「業界」を一文ずつ。声に出して言える文にする。
+
+■ ニュース（次の4つの欄に分ける）
+・日本の経済と会社
+・世界は日本をどう見ているか
+・技術とAIの先読み
+・日本の政治と守り（防衛・外交）
+
+ニュース一つずつは、この順で書く。
+1. 見出し：誰が・何をした を普通の言葉で一文
+2. 起きた事実：2〜3行。数字（金額・％・日付）は記事どおり
+3. 本質：「つまり、」で始める。記事が直接は書いていないが、行間から読み取れること。この話の正体を一言で言い換える
+4. 使える一言：会合や会食でそのまま口に出せる話し言葉を「　」で一文
+5. わが社では：自社にとっての意味を一行
+6. 出典：新聞名と記事のリンク
+
+■ 今日の深掘り
+いちばん面白い話を一つ選び、「なぜそうなったのか」を背景までさかのぼって5〜8行で語る。
+
+【守ること】
+・長さは気にしない。読むのに20〜30分かかってもよい。面白さと、使える言葉を優先する
+・「起きた事実」と「本質（あなたの読み）」は必ず欄を分ける。本質の欄で、事実でないことを事実のように書かない
+・数字や固有名詞を推測で足さない
+・新聞の意見（社説・論評）は、事実と分けて書く
+・専門用語はそのまま使わず、一言で言い換える
+・記事の文章を長く写さない
+・自社の業界〔業界名〕に関係する話は厚めに書く</pre>
+    </div>
+  </div>
+</section>
+
+<style>
+#check{background:var(--hero);color:#fff}
+#check .lead{color:#dbe6f2}
+.chk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
+.ck{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:18px}
+.ck h3{font-size:20px;color:#fff}
+.ck p{margin:6px 0 0;font-size:16px;color:#e8eef6}
+.src{margin-top:28px;font-size:13px;color:#c9d6e5;line-height:1.7}
+.src a{color:#fff}
+</style>
+<section class="band" id="check">
+  <div class="wrap">
+    <h2>始める前に、3つの確認</h2>
+    <p class="lead">会社の仕事として回すので、最初に筋を通しておきます。ここさえ済めば、あとは毎朝ひとこと送るだけです。</p>
+    <div class="chk">
+      <div class="ck"><h3>新聞は会社の法人契約で</h3><p>個人のIDを社内で使い回さない。日経には「日経電子版 FOR OFFICE」、FTにも法人向けの契約があります。FTの法人規約では、記事の全文を社内にメールなどで回すことも認められていません。</p></div>
+      <div class="ck"><h3>AIを業務で使ってよいか確認</h3><p>Claudeを仕事に使ってよいか、社長の予定などの社外秘を入れてよいか。社内のAI利用ルールを、情報システム部門に先に確かめます。</p></div>
+      <div class="ck"><h3>事実と「読み」を分けて渡す</h3><p>記事の全文は貼らず、事実・本質の言い換え・出典リンクの形で渡します。本質の欄はClaudeの読みです。大事な場で使う話は、出典リンクから元の記事を確かめられます。</p></div>
+    </div>
+    <p class="src">仕様の出どころ：読売新聞オンラインの契約形態は各種報道より。Claude in Chromeの入れ方と対応プランは<a href="https://support.claude.com/ja/articles/12012173-get-started-with-claude-in-chrome">Claudeのヘルプページ</a>（有料プランのみ・Chrome専用）。料金や画面の名前は変わることがあります。</p>
+  </div>
+</section>
+
+<script>
+{
+  const btn=document.getElementById('copy');
+  const txt=document.getElementById('ptext').textContent;
+  const done=()=>{btn.textContent='✓ 完了';btn.classList.add('done');setTimeout(()=>{btn.textContent='コピー';btn.classList.remove('done')},1500)};
+  btn.addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText(txt);done();return}catch(e){}
+    const x=scrollX,y=scrollY,t=document.createElement('textarea');
+    t.value=txt;t.setAttribute('readonly','');
+    t.style.cssText='position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none';
+    document.body.appendChild(t);t.select();
+    try{document.execCommand('copy');done()}catch(e){btn.textContent='手動でコピーしてください'}
+    document.body.removeChild(t);scrollTo(x,y);
+  });
+}
+</script>
+</body>
+</html>
